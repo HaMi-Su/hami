@@ -1,0 +1,12 @@
+[package]
+name = "drawtool"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+global-hotkey = "0.6"
+
+[profile.release]
+opt-level = 2
+lto = true
